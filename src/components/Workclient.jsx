@@ -5,7 +5,7 @@ import WhyWorkWithUs from "@/components/WhyWorkWithUs";
 import React from "react";
 import NavigationWhite from "@/components/Navigation2";
 
-export default function Work() {
+export default function WorkClient() {
   return (
     <>
       <NavigationWhite />

@@ -3,7 +3,7 @@
 const pricingPlans = [
   {
     title: "Launch",
-    price: "$750",
+    price: "$999",
     description:
       "Best for startups and early-stage businesses looking to launch fast with a strong digital foundation.",
     gradient: "from-black via-neutral-900 to-neutral-800",
@@ -20,7 +20,7 @@ const pricingPlans = [
   },
   {
     title: "Build & Scale",
-    price: "$1,499",
+    price: "$1,999",
     description:
       "Designed for growing businesses that need scalable design, strong engineering, and future-ready technology.",
     gradient: "custom",

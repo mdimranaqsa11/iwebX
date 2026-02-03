@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 export default function LetsTalkCTA() {
   return (
@@ -17,9 +18,12 @@ export default function LetsTalkCTA() {
           Let&apos;s Talk
         </h1>
 
-        <button className="mt-8 rounded-full bg-white px-8 py-3 text-sm font-semibold text-black transition hover:scale-105 hover:bg-white/90 sm:mt-10 sm:px-10 sm:py-4 md:text-base">
+        <Link
+          href={"/contact"}
+          className="mt-8 rounded-full bg-white px-8 py-3 text-sm font-semibold text-black transition hover:scale-105 hover:bg-white/90 sm:mt-10 sm:px-10 sm:py-4 md:text-base"
+        >
           Start
-        </button>
+        </Link>
       </div>
     </section>
   );

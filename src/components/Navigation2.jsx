@@ -2,32 +2,42 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation"; // Add this
 
 const navItems = ["Home", "About", "Works", "Contact"];
 
 function NavigationWhite() {
+  const pathname = usePathname(); // Add this
   const [active, setActive] = useState("Contact");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
+
+  // Reset menu on route change
+  useEffect(() => {
+    setMobileMenuOpen(false);
+    setIsVisible(true);
+  }, [pathname]);
 
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
 
       if (currentScrollY > lastScrollY && currentScrollY > 50) {
-        // Scroll down - hide navbar
         setIsVisible(false);
       } else {
-        // Scroll up - show navbar
         setIsVisible(true);
       }
 
       setLastScrollY(currentScrollY);
     };
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    // Add passive option for better performance
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll, { passive: true });
+    };
   }, [lastScrollY]);
 
   return (
@@ -112,7 +122,7 @@ function NavigationWhite() {
               </div>
             </Link>
             <Link
-              href="/Contact"
+              href="/contact"
               className="relative text-black cursor-pointer rounded-[62rem] mx-auto text-[0.8rem] md:text-[0.9rem] font-normal no-underline transition-all duration-200 shadow-[0_4px_11px_rgba(0,0,0,0.2)]"
             >
               <div className="relative bg-black/10 rounded-[62rem] flex flex-row justify-center items-center px-3 py-3 md:px-[1.875rem] md:py-[0.8rem] transition-shadow duration-200 overflow-hidden shadow-[inset_0_0_7px_rgba(0,0,0,0.18)] hover:shadow-[inset_0_0_12px_rgba(0,0,0,0.3)]">
@@ -151,7 +161,7 @@ function NavigationWhite() {
               <div className="text-[0.9rem] font-medium">Works</div>
             </Link>
             <Link
-              href="/Contact"
+              href="/contact"
               className="text-black mx-6 my-2 rounded-[62rem] bg-black/10 hover:bg-black/20 transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >

@@ -24,33 +24,12 @@ const SectionTestimonials = () => {
           Trusted by Healthcare & Education Brands
         </h3>
 
-        {/* Cards */}
-        <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 md:gap-8 lg:grid-cols-3 lg:gap-10">
+        {/* Grid */}
+        <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-10">
           {testimonials.map((item, index) => (
             <div
               key={index}
-              className="
-                bnw-grid-1
-                relative
-                flex
-                min-h-[280px]
-                flex-col
-                justify-center
-                rounded-2xl
-                border
-                border-white/40
-                px-6
-                py-8
-                text-white
-                backdrop-blur-xl
-                sm:min-h-[300px]
-                sm:px-8
-                sm:py-10
-                md:min-h-[320px]
-                md:rounded-[20px]
-                md:px-10
-                md:py-12
-              "
+              className="bnw-grid-1 relative flex min-h-[280px] flex-col justify-center rounded-2xl border border-white/40 px-6 py-8 text-white backdrop-blur-xl sm:min-h-[300px] sm:px-8 sm:py-10 md:min-h-[320px] md:px-10 md:py-12"
             >
               {/* Quote */}
               <p className="mb-6 text-center text-sm leading-relaxed text-white/90 sm:mb-8 sm:text-base md:mb-10">
