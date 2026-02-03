@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation"; // Add this
+import { usePathname } from "next/navigation";
 
 const navItems = ["Home", "About", "Works", "Contact"];
 
@@ -114,7 +114,7 @@ function NavigationWhite() {
               </div>
             </Link>
             <Link
-              href="/works"
+              href="/work"
               className="relative z-[5] text-black rounded-[40px] flex items-center min-h-[2.25rem] px-3 md:px-5 no-underline"
             >
               <div className="text-[0.75rem] md:text-[0.9rem] font-medium transition-opacity duration-[450ms] hover:opacity-75">
@@ -154,7 +154,7 @@ function NavigationWhite() {
               <div className="text-[0.9rem] font-medium">About</div>
             </Link>
             <Link
-              href="/works"
+              href="/work"
               className="text-black px-6 py-3 hover:bg-black/10 transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
