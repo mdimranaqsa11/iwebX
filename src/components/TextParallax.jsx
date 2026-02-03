@@ -46,8 +46,8 @@ function TextParallax() {
           direction="right"
           left="-25%"
           progress={scrollYProgress}
-          start="Design and technology"
-          end="built for real results"
+          start="Design and"
+          end="built for"
           video="/videos/loop.mp4"
         />
       </div>

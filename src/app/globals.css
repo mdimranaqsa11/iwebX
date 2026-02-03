@@ -372,9 +372,6 @@ text-hero-2 {
 }
 
 .heading-8 {
-  font-size: var(--_typography---h5--font-size);
-  line-height: var(--_typography---h5--lineheight);
-  font-weight: var(--_typography---h5--weight);
   letter-spacing: -0.64px;
   text-transform: none;
   color: white;

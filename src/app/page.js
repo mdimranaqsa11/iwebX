@@ -221,7 +221,7 @@ export default function Home() {
 
             <div className="texthero" ref={textHeroRef}>
               <div className="creditsregister">
-                <div className="heading-8 text-xs sm:text-sm md:text-base">
+                <div className="heading-8 text-sm md:text-2xl">
                   Design Studio®
                 </div>
               </div>
