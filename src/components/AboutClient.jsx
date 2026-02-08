@@ -33,6 +33,13 @@ export default function AboutClient() {
               Building long-term partnerships through quality and innovation.
             </p>
           </div>
+          <div>
+            <img
+              src="/images/WhatsApp Image 2026-02-07 at 7.59.28 AM (1).jpeg"
+              alt=""
+              srcset=""
+            />
+          </div>
         </div>
       </motion.div>
 

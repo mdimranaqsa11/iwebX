@@ -19,9 +19,9 @@ const team = [
     align: "right",
   },
   {
-    name: "Waquar Ahmad",
+    name: "Waquar Ahmad, ( Moscow Russia )",
     role: "International Coordinator, +79998511786",
-    image: "/images/Waquar-Ahmad.png",
+    image: "/images/Waquar-Ahmad.jpeg",
     align: "left",
   },
   {
