@@ -17,14 +17,16 @@ export default function AboutClient() {
         viewport={{ once: true }}
         className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20 md:px-10 md:py-24 lg:py-32"
       >
-        <div className="grid gap-8 md:grid-cols-2">
+        <div className="grid gap-8">
           <div>
             <h2 className="text-3xl font-bold">Our Mission</h2>
             <p className="mt-4 text-gray-600">
               We deliver innovative digital solutions that help businesses grow.
             </p>
           </div>
-
+          <div>
+            <img src="/images/modern-equipped-computer-lab.jpg" alt="pic" />
+          </div>
           <div>
             <h2 className="text-3xl font-bold">Our Vision</h2>
             <p className="mt-4 text-gray-600">

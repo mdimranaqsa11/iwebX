@@ -19,10 +19,16 @@ const team = [
     align: "right",
   },
   {
+    name: "Waquar Ahmad",
+    role: "International Coordinator, +79998511786",
+    image: "/images/Waquar-Ahmad.png",
+    align: "left",
+  },
+  {
     name: "Nadeem Ansari",
     role: "Business Marketing Head",
     image: "/images/WhatsApp Image 2026-01-29 at 7.41.03 PM.jpeg",
-    align: "left",
+    align: "right",
   },
 ];
 
