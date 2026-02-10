@@ -53,7 +53,7 @@ const Section1 = ({ scrollYProgress }) => {
   return (
     <motion.div
       style={{ scale, rotate }}
-      className="sticky top-0 h-screen bg-black"
+      className="sticky top-0 sm:h-[40vh] h-[50vh] bg-black"
     ></motion.div>
   );
 };
