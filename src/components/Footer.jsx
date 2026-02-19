@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Instagram, Linkedin, Twitter, Github } from "lucide-react";
+import { Instagram, Linkedin, Github, Facebook } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -37,8 +37,14 @@ export default function Footer() {
 
           {/* Social icons */}
           <div className="flex gap-3 sm:gap-4">
-            <SocialIcon href="#" icon={<Instagram size={18} />} />
-            <SocialIcon href="#" icon={<Twitter size={18} />} />
+            <SocialIcon
+              href="https://www.instagram.com/iwebx.tech?igsh=MTVsZGthNmY0eGRpdA%3D%3D&utm_source=qr"
+              icon={<Instagram size={18} />}
+            />
+            <SocialIcon
+              href="https://www.facebook.com/share/1CBTvEzG8q/?mibextid=wwXIfr"
+              icon={<Facebook size={18} />}
+            />
             <SocialIcon href="#" icon={<Linkedin size={18} />} />
             <SocialIcon href="#" icon={<Github size={18} />} />
           </div>
