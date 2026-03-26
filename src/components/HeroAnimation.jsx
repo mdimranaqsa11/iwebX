@@ -125,7 +125,7 @@ export default function HeroAnimation() {
       <div className="generalcontainer sticky top-0 h-screen overflow-hidden">
         <section className="herosite h-full">
           <div className="hero-imagecontainer" ref={imageContainerRef}>
-            <Image
+            {/* <Image
               ref={imageRef}
               src="/images/hero-image.png"
               alt="HeroPhotography"
@@ -133,7 +133,7 @@ export default function HeroAnimation() {
               width={1920}
               height={1080}
               priority
-            />
+            /> */}
             <div className="blurelipse" ref={blurRef}></div>
           </div>
 
