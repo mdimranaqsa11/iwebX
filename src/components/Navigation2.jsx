@@ -122,6 +122,14 @@ function NavigationWhite() {
               </div>
             </Link>
             <Link
+              href="#"
+              className="relative z-[5] text-black rounded-[40px] flex items-center min-h-[2.25rem] px-3 md:px-5 no-underline"
+            >
+              <div className="text-[0.75rem] md:text-[0.9rem] font-medium transition-opacity duration-[450ms] hover:opacity-75">
+                Apply
+              </div>
+            </Link>
+            <Link
               href="/contact"
               className="relative text-black cursor-pointer rounded-[62rem] mx-auto text-[0.8rem] md:text-[0.9rem] font-normal no-underline transition-all duration-200 shadow-[0_4px_11px_rgba(0,0,0,0.2)]"
             >
@@ -159,6 +167,13 @@ function NavigationWhite() {
               onClick={() => setMobileMenuOpen(false)}
             >
               <div className="text-[0.9rem] font-medium">Works</div>
+            </Link>
+            <Link
+              href="#"
+              className="text-black px-6 py-3 hover:bg-black/10 transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              <div className="text-[0.9rem] font-medium">Apply</div>
             </Link>
             <Link
               href="/contact"

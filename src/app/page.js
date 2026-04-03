@@ -11,6 +11,7 @@ import LetsTalkCTA from "@/components/LetsTalkCTA";
 import Footer from "@/components/Footer";
 import TextParallax from "@/components/TextParallax";
 import HeroAnimation from "@/components/HeroAnimation";
+import CollaborationSection from "@/components/CollaborationSection";
 
 export default function Home() {
   const container = useRef(null);
@@ -39,6 +40,7 @@ export default function Home() {
       <SectionTestimonials />
       <PricingSection />
       <WhyWorkWithUs />
+      <CollaborationSection />
       <LetsTalkCTA />
       <Footer />
     </>

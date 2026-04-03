@@ -9,13 +9,13 @@ const team = [
   {
     name: "Imran Ansari",
     role: "Founder & CEO",
-    image: "/images/WhatsApp Image 2026-01-29 at 7.51.46 AM.jpeg",
+    image: "/images/WhatsApp Image 2026-03-15 at 1.38.50 PM.jpeg",
     align: "left",
   },
   {
     name: "Salman Qureshi",
     role: "Technical Manager",
-    image: "/images/WhatsApp Image 2026-02-01 at 4.12.58 AM.jpeg",
+    image: "/images/WhatsApp Image 2026-03-15 at 10.17.58 PM.jpeg",
     align: "right",
   },
   {
@@ -27,7 +27,7 @@ const team = [
   {
     name: "Nadeem Ansari",
     role: "Business Marketing Head",
-    image: "/images/WhatsApp Image 2026-01-29 at 7.41.03 PM.jpeg",
+    image: "/images/WhatsApp Image 2026-03-28 at 11.32.55 PM.jpeg",
     align: "right",
   },
 ];
