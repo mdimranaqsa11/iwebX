@@ -9,7 +9,7 @@ const team = [
   {
     name: "Imran Ansari",
     role: "Founder & CEO",
-    image: "/images/WhatsApp Image 2026-03-15 at 1.38.50 PM.jpeg",
+    image: "/images/sir1.jpeg",
     align: "left",
   },
   {
