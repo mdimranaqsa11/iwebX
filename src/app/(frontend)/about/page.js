@@ -8,6 +8,7 @@ export default function About() {
   return (
     <>
       <NavigationWhite />
+      
       <AboutClient />
     </>
   );
