@@ -29,7 +29,7 @@ export default function ContactClient() {
                 </h2>
                 <p className="text-lg text-black sm:text-xl">+91 98-68438203</p>
                 <p className="text-lg text-black sm:text-xl">
-                  support@iwebx.tech
+                  iwebx.techai@gmail.com
                 </p>
               </div>
 
@@ -40,7 +40,7 @@ export default function ContactClient() {
                 </h2>
                 <p className="text-lg text-black sm:text-xl">+91 7011733779</p>
                 <p className="text-lg text-black sm:text-xl">
-                  support@iwebx.tech
+                  iwebx.techai@gmail.com
                 </p>
               </div>
 
