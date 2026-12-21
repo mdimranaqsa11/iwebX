@@ -13,22 +13,16 @@ const team = [
     align: "left",
   },
   {
-    name: "Salman Qureshi",
-    role: "Technical Manager",
-    image: "/images/WhatsApp Image 2026-03-15 at 10.17.58 PM.jpeg",
-    align: "right",
-  },
-  {
     name: "Waquar Ahmad, ( Moscow Russia )",
     role: "International Coordinator, +79998511786",
     image: "/images/Waquar-Ahmad.jpeg",
-    align: "left",
+    align: "right",
   },
   {
     name: "Nadeem Ansari",
     role: "Business Marketing Head",
     image: "/images/WhatsApp Image 2026-03-28 at 11.32.55 PM.jpeg",
-    align: "right",
+    align: "left",
   },
 ];
 
